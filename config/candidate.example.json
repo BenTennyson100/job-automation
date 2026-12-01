@@ -1,0 +1,70 @@
+{
+  "name": "<Your Full Name>",
+  "email": "<you@example.com>",
+  "phone": "<+91-XXXXXXXXXX>",
+  "city": "<city>",
+  "country": "<country>",
+  "linkedin": "<https://linkedin.com/in/your-handle>",
+  "github": "<https://github.com/your-handle>",
+  "headline": "<one-line headline, e.g. Early-career AI engineer>",
+  "resume_path": "<C:/path/to/Your_Resume.pdf>",
+  "sources_note": "<sources_note>",
+  "verified_skills": [
+    "<verified_skills>"
+  ],
+  "experience": [
+    {
+      "role": "<role>",
+      "company": "<company>",
+      "period": "<period>",
+      "mode": "<mode>",
+      "highlights": [
+        "<highlights>"
+      ]
+    }
+  ],
+  "projects": [
+    "<projects>"
+  ],
+  "education": {
+    "degree": "<degree>",
+    "institution": "<institution>",
+    "period": "<period>",
+    "cgpa": "<cgpa>"
+  },
+  "achievements": [
+    "<achievements>"
+  ],
+  "years_experience_claimed": null,
+  "years_experience_note": "<years_experience_note>",
+  "location_preferences": [
+    {
+      "priority": 1,
+      "type": "<type>",
+      "note": "<note>"
+    }
+  ],
+  "min_remote_monthly_usd": 800,
+  "prefer_five_day_week": true,
+  "target_title_keywords": [
+    "<target_title_keywords>"
+  ],
+  "exclude_title_keywords": [
+    "<exclude_title_keywords>"
+  ],
+  "location_keywords_india": [
+    "<location_keywords_india>"
+  ],
+  "non_india_location_keywords": [
+    "<non_india_location_keywords>"
+  ],
+  "career_search_urls": [
+    "<career_search_urls>"
+  ],
+  "search_urls": [
+    "<search_urls>"
+  ],
+  "search_urls_extra": [],
+  "search_urls_note": "<search_urls_note>",
+  "_how_to_use": "Copy this file to config/candidate.json and replace every <placeholder>. Only put facts you can prove in an interview. Keep years_experience_claimed null unless you can defend it."
+}

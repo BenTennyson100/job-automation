@@ -1,0 +1,10 @@
+# Core pipeline (harvest -> shortlist -> enrich -> compose -> tracker)
+requests>=2.31
+beautifulsoup4>=4.12
+openpyxl>=3.1
+
+# Only needed for the Wellfound browser agent (run_wellfound.py / wf_agent)
+playwright>=1.44
+
+# Tests
+pytest>=8.0

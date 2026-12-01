@@ -1,0 +1,29 @@
+# --- Secrets: never committed (API keys live in .env or the environment) ---
+.env
+.dev.vars
+*.key
+*.pem
+
+# --- Python ---
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# --- Local run data. Everything under state/ is ignored, then the handful of
+# --- files that make a fresh clone useful are re-included.
+state/*
+!state/history.json
+!state/hiredoor_jobs.jsonl
+!state/email_apply_shortlist.json
+!state/email_apply_enriched.json
+!state/email_apply_final.json
+
+# --- Your real profile and email body (only the .example versions ship) ---
+config/candidate.json
+config/email_body.txt
+
+# --- Machine-local / imported material ---
+.cloud-attachments/
+.freebuff/

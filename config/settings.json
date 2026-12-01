@@ -1,0 +1,18 @@
+{
+  "max_jobs_per_run": 5,
+  "headless": false,
+  "browser_profile_dir": "",
+  "page_timeout_seconds": 45,
+  "max_navigation_retries": 1,
+  "max_search_scrolls": 6,
+  "max_search_pages": 14,
+  "max_runtime_minutes": 150,
+  "human_wait_max_seconds": 300,
+  "inter_job_delay_seconds_min": 3,
+  "inter_job_delay_seconds_max": 8,
+  "skip_already_processed": true,
+  "require_approval_before_submit": true,
+  "nim_model": "",
+  "nim_model_note": "NVIDIA NIM model id for application-message generation; empty = auto-select a Nemotron/llama instruct model by preference order. The API key is never stored here - it lives in the environment or the local .env file as NVIDIA_API_KEY.",
+  "career_pool_cards": 900
+}

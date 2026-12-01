@@ -1,0 +1,27 @@
+Dear {company} Hiring Team,
+
+I would like to apply for the {role} role{where} ({url}).
+
+Replace this paragraph with two or three sentences about your most relevant
+work. Keep every claim true and checkable — a hiring manager will ask about it.
+
+My working stack: <your languages, frameworks and tools>.
+
+My resume is attached. I am based in <city> and open to on-site, hybrid or
+remote work.
+
+Best regards,
+<Your Name>
+<phone> | <email>
+LinkedIn: <profile URL>
+GitHub: <profile URL>
+
+---
+
+HOW TO USE THIS FILE
+1. Copy it to config/email_body.txt (that file is git-ignored, so your details
+   stay out of the repository).
+2. Keep the {company}, {role}, {where} and {url} placeholders exactly as they
+   are - the script fills them per listing.
+3. scripts/email_apply_final.py uses this file when it exists, and falls back to
+   the template built into the script otherwise.
