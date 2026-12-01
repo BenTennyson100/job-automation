@@ -32,11 +32,34 @@ SUBJECT_RE = re.compile(r"subject(?:\s+line)?\s*[:\-]?\s*[\"“']([^\"”']{3,12
 SUBJECT_ALT = re.compile(r"subject(?:\s+line)?\s*[:\-]\s*([^\n.]{3,120})", re.I)
 
 
-def instruction(html_text: str) -> str:
+MAILTO_HREF = re.compile(r"mailto:([^\"<>\s]+)", re.I)
+
+
+def apply_bar(html_text: str) -> tuple[str, str]:
+    """Return (instruction text, mailto href) from the rendered apply bar.
+
+    Every HireDoor page also repeats "How to apply" inside an FAQ answer
+    ("Send your application by email using the address shown in How to apply ..."),
+    so the first occurrence is boilerplate. Only the rendered apply bar is
+    followed by a mailto: link, which is what makes the listing email-applyable
+    and also carries the required subject line as a query parameter.
+    """
     i = html_text.find("How to apply")
-    if i < 0:
+    best: tuple[str, str] = ("", "")
+    while i >= 0:
+        window = html_text[i:i + 800]
+        href = MAILTO_HREF.search(window)
+        if href:
+            best = (window, href.group(1))
+            break
+        i = html_text.find("How to apply", i + 1)
+    return best
+
+
+def instruction(chunk_html: str) -> str:
+    if not chunk_html:
         return ""
-    chunk = TAG.sub(" ", html_text[i:i + 700])
+    chunk = TAG.sub(" ", chunk_html)
     chunk = html.unescape(chunk)
     chunk = re.sub(r"\s+", " ", chunk)
     # stop at the next section heading if present
@@ -45,6 +68,20 @@ def instruction(html_text: str) -> str:
         if j > 20:
             chunk = chunk[:j]
     return chunk.strip()[:400]
+
+
+def subject_from_mailto(href: str) -> str:
+    """The subject= param of the listing's own mailto: link, if any."""
+    from urllib.parse import parse_qs, unquote
+
+    # Unescape first: the href carries entities like &#x27; (apostrophe) and
+    # &amp;, and a raw &#x27; would otherwise split the query at its '&'.
+    href = html.unescape(href or "")
+    if "?" not in href:
+        return ""
+    qs = parse_qs(href.split("?", 1)[1], keep_blank_values=False)
+    vals = qs.get("subject") or []
+    return unquote(vals[0]).strip() if vals else ""
 
 
 def enrich(rec: dict) -> dict:
@@ -56,13 +93,18 @@ def enrich(rec: dict) -> dict:
         out["instruction"] = f"fetch failed: {type(exc).__name__}"
         return out
     out["live"] = True
-    text = instruction(page)
+    bar, href = apply_bar(page)
+    text = instruction(bar)
     out["instruction"] = text
+    out["apply_mailto"] = html.unescape(href).split("?", 1)[0] if href else ""
     out["live_emails"] = company_emails(page)[:3]
-    subj = SUBJECT_RE.search(text) or SUBJECT_ALT.search(text)
-    out["subject_hint"] = (subj.group(1).strip() if subj else "")
-    mentions_email = bool(re.search(r"\b(mail|email|e-mail|resume|cv)\b", text, re.I))
-    out["email_channel"] = bool(mentions_email and out["email"])
+    subj = subject_from_mailto(href)
+    if not subj:
+        found = SUBJECT_RE.search(text) or SUBJECT_ALT.search(text)
+        subj = found.group(1).strip() if found else ""
+    out["subject_hint"] = subj
+    # Email is the channel only when the page's own apply bar offers a mailto:.
+    out["email_channel"] = bool(href and out["email"])
     return out
 
 
