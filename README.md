@@ -33,8 +33,8 @@ invents a company, a contact or a skill.
 Requires **Python 3.11+** (3.13 tested) and `pip`.
 
 ```bash
-git clone https://github.com/Ranjithsingh2004/<repo>.git
-cd <repo>
+git clone https://github.com/Ranjithsingh2004/job-application-machine.git
+cd job-application-machine
 
 python -m venv .venv
 # Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
