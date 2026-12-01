@@ -1,5 +1,5 @@
 {
-  "count": 92,
+  "count": 126,
   "emails": [
     {
       "company": "Excellence Technologies",
@@ -828,6 +828,244 @@
       "body": "Dear Valuepitch Hiring Team,\n\nI would like to apply for the Forward Deployed Engineer role, Mumbai Maharashtra IN (https://hiredoor.in/jobs/forward-deployed-engineer-649dfb).\n\nI am an early-career AI engineer based in Bangalore. I am currently an Applied AI Engineer Intern at Vidal Health, where I build automation for pharmacy preauthorization and claims adjudication handling 10,000-20,000+ requests a week, including an OCR pipeline with ICD code-pair validation and a claims fraud-scoring model built on normalized risk features. Before that, as an AI Developer Intern at Spinabot (remote), I shipped ChatbotBuilder to production on Next.js, React and Convex, with a RAG support pipeline and LLM-driven intent classification with confidence-threshold auto-resolution.\n\nMy working stack: Python, FastAPI, LangChain/LangGraph, CrewAI, tool calling and MCP, embeddings and vector databases, OCR pipelines, Pandas/OpenPyXL, AWS, MongoDB, Next.js/React, and the OpenAI, Anthropic and Mistral APIs. I am completing a B.Tech in Computer Science (AI/ML) at Jain University, Bangalore.\n\nMy resume is attached. I am based in Bangalore and open to on-site, hybrid or remote work, and can join at short notice.\n\nBest regards,\nRanjith Singh\n+91-6300623020 | ranjithsingh5424@gmail.com\nLinkedIn: https://linkedin.com/in/ranjith-singh-880408282\nGitHub: https://github.com/Ranjithsingh2004\n",
       "url": "https://hiredoor.in/jobs/forward-deployed-engineer-649dfb",
       "instruction": "How to apply\\u003c/h3\\u003e\\u003cp\\u003eEmail the given email with the subject line \\u0026quot;Application for Forward Deployed Engineer\\u0026quot;. Include your resume, project links, and three lines about what you personally built.\\u003c/p\\u003e\\\",\\\"datePosted\\\":\\\"2026-11-26\\\",\\\"validThrough\\\":\\\"2026-12-26T11:04+05:30\\\",\\\"employmentType\\\":\\\"FULL_TIME\\\",\\\"hiringOrganization\\\":{\\\"@type\\\":\\\"Organiz"
+    },
+    {
+      "company": "AHEAD",
+      "role": "Software Apprentice (Fresher)",
+      "to": "shipra.singh@ahead.com",
+      "subject": "Application: Software Apprentice (Fresher) at AHEAD",
+      "url": "https://hiredoor.in/jobs/software-apprentice-fresher--979a3e"
+    },
+    {
+      "company": "AllEvents",
+      "role": "AI/ML Intern",
+      "to": "hr@allevents.in",
+      "subject": "Application: AI/ML Intern at AllEvents",
+      "url": "https://hiredoor.in/jobs/ai-ml-intern-630019"
+    },
+    {
+      "company": "AskGalore",
+      "role": "AI Intern",
+      "to": "hr@askgalore.com",
+      "subject": "Application: AI Intern at AskGalore",
+      "url": "https://hiredoor.in/jobs/ai-intern-609669"
+    },
+    {
+      "company": "DTC Group",
+      "role": "AI Coordinator Intern",
+      "to": "hr@dtcgroup.in",
+      "subject": "Application: AI Coordinator Intern at DTC Group",
+      "url": "https://hiredoor.in/jobs/ai-coordinator-intern-6cf76e"
+    },
+    {
+      "company": "Enerva Marine Solutions",
+      "role": "Junior .NET Full Stack Developer",
+      "to": "hr@enervamarine.com",
+      "subject": "Application: Junior .NET Full Stack Developer at Enerva Marine Solutions",
+      "url": "https://hiredoor.in/jobs/junior-net-full-stack-developer-4a22c1"
+    },
+    {
+      "company": "Fast Code AI",
+      "role": "Software Development Engineer Intern",
+      "to": "manali@fastcode.ai",
+      "subject": "Application: Software Development Engineer Intern at Fast Code AI",
+      "url": "https://hiredoor.in/jobs/software-development-engineer-intern-8c9c71"
+    },
+    {
+      "company": "G - TECH Education (Adeona Technologies)",
+      "role": "Backend Software Engineering Intern",
+      "to": "hr@adeonatech.net",
+      "subject": "Application: Backend Software Engineering Intern at G - TECH Education (Adeona Technologies)",
+      "url": "https://hiredoor.in/jobs/backend-software-engineering-intern-58ad8d"
+    },
+    {
+      "company": "Playo",
+      "role": "DevOps Engineering Intern",
+      "to": "careers@playo.co",
+      "subject": "Application: DevOps Engineering Intern at Playo",
+      "url": "https://hiredoor.in/jobs/devops-engineering-intern-b23d73"
+    },
+    {
+      "company": "Smartbox Ecommerce Solutions Pvt. Ltd.",
+      "role": "Jr. QA Engineer",
+      "to": "navjot.kaur@smartboxlockers.com",
+      "subject": "Application: Jr. QA Engineer at Smartbox Ecommerce Solutions Pvt. Ltd.",
+      "url": "https://hiredoor.in/jobs/jr-qa-engineer-1ea7cd"
+    },
+    {
+      "company": "TISSA Technology",
+      "role": "Junior Python Developer",
+      "to": "career@tissatech.com",
+      "subject": "Application: Junior Python Developer at TISSA Technology",
+      "url": "https://hiredoor.in/jobs/junior-python-developer-821871"
+    },
+    {
+      "company": "ClimaCrew",
+      "role": "Data Analyst Intern",
+      "to": "careers@climacrew.in",
+      "subject": "Application: Data Analyst Intern at ClimaCrew",
+      "url": "https://hiredoor.in/jobs/data-analyst-intern-205445"
+    },
+    {
+      "company": "Exaktcode India",
+      "role": "AWS DevOps Engineer",
+      "to": "vasanth@exaktcode.co.in",
+      "subject": "Application: AWS DevOps Engineer at Exaktcode India",
+      "url": "https://hiredoor.in/jobs/aws-devops-engineer-d11e68"
+    },
+    {
+      "company": "Feeding India (Zomato)",
+      "role": "SDE Intern",
+      "to": "hiring@feedingindia.org",
+      "subject": "Application: SDE Intern at Feeding India (Zomato)",
+      "url": "https://hiredoor.in/jobs/sde-intern-bbda8b"
+    },
+    {
+      "company": "SparrowBytes FinTech Solutions",
+      "role": "Web Developer Intern",
+      "to": "careers@sparrowbytes.com",
+      "subject": "Application: Web Developer Intern at SparrowBytes FinTech Solutions",
+      "url": "https://hiredoor.in/jobs/web-developer-intern-ebe65f"
+    },
+    {
+      "company": "Wits Innovation Lab",
+      "role": "Full Stack Developer Intern",
+      "to": "prabhnoork.ahluwalia@thewitslab.com",
+      "subject": "Application: Full Stack Developer Intern at Wits Innovation Lab",
+      "url": "https://hiredoor.in/jobs/full-stack-developer-intern-0e55e7"
+    },
+    {
+      "company": "Alpha Software",
+      "role": "Full-Stack Developer (AI)",
+      "to": "info@alphasoftware.co.in",
+      "subject": "Application: Full-Stack Developer (AI) at Alpha Software",
+      "url": "https://hiredoor.in/jobs/full-stack-developer-ai--7e6487"
+    },
+    {
+      "company": "Bear Systems",
+      "role": "Data Analytics Intern",
+      "to": "info@bearsystems.in",
+      "subject": "Application: Data Analytics Intern at Bear Systems",
+      "url": "https://hiredoor.in/jobs/data-analytics-intern-216289"
+    },
+    {
+      "company": "BigOpenCloud Inc",
+      "role": "Software Engineer",
+      "to": "careers@bigopen.ai",
+      "subject": "Application: Software Engineer at BigOpenCloud Inc",
+      "url": "https://hiredoor.in/jobs/software-engineer-cb4245"
+    },
+    {
+      "company": "C5i",
+      "role": "Data Analyst",
+      "to": "careers@c5i.ai",
+      "subject": "Application: Data Analyst at C5i",
+      "url": "https://hiredoor.in/jobs/data-analyst-2e04c7"
+    },
+    {
+      "company": "CODOCLY",
+      "role": "Software Engineering Intern",
+      "to": "founder@codocly.in",
+      "subject": "Application: Software Engineering Intern at CODOCLY",
+      "url": "https://hiredoor.in/jobs/software-engineering-intern-d63dff"
+    },
+    {
+      "company": "Data Couch",
+      "role": "Software Technical Intern",
+      "to": "himani@datacouch.io",
+      "subject": "Application: Software Technical Intern at Data Couch",
+      "url": "https://hiredoor.in/jobs/software-technical-intern-f0f76e"
+    },
+    {
+      "company": "Netlarx",
+      "role": "Software Engineering Intern",
+      "to": "amitupad@netlarx.com",
+      "subject": "Application: Software Engineering Intern at Netlarx",
+      "url": "https://hiredoor.in/jobs/software-engineering-intern-dd7670"
+    },
+    {
+      "company": "New Street Technologies",
+      "role": "Associate Software Engineer",
+      "to": "careers@newstreettech.com",
+      "subject": "Application: Associate Software Engineer at New Street Technologies",
+      "url": "https://hiredoor.in/jobs/associate-software-engineer-bc5eb5"
+    },
+    {
+      "company": "Prosperr.io",
+      "role": "AI/ML Engineer",
+      "to": "sonakshi.bhowmik@prosperr.io",
+      "subject": "Application: AI/ML Engineer at Prosperr.io",
+      "url": "https://hiredoor.in/jobs/ai-ml-engineer-446de0"
+    },
+    {
+      "company": "Blutec.AI + INSTA BIZ WEB",
+      "role": "Full-Stack AI Engineer",
+      "to": "careers@blutec.ai",
+      "subject": "Application: Full-Stack AI Engineer at Blutec.AI + INSTA BIZ WEB",
+      "url": "https://hiredoor.in/jobs/full-stack-ai-engineer-4355df"
+    },
+    {
+      "company": "RedFerns Tech",
+      "role": "Node.js Developer",
+      "to": "priya@redfernstech.com",
+      "subject": "Application: Node.js Developer at RedFerns Tech",
+      "url": "https://hiredoor.in/jobs/node-js-developer-87642a"
+    },
+    {
+      "company": "VQcodes Software Solutions",
+      "role": "Python Developer",
+      "to": "hr@vqcodes.com",
+      "subject": "Application: Python Developer at VQcodes Software Solutions",
+      "url": "https://hiredoor.in/jobs/python-developer-953f86"
+    },
+    {
+      "company": "CSG Technosol Private Limited",
+      "role": "Full Stack Developer",
+      "to": "akansha.kohli@csgtech.in",
+      "subject": "Application: Full Stack Developer at CSG Technosol Private Limited",
+      "url": "https://hiredoor.in/jobs/full-stack-developer-4a2d22"
+    },
+    {
+      "company": "Dermatouch",
+      "role": "Data Analyst",
+      "to": "hiring@dermatouch.com",
+      "subject": "Application: Data Analyst at Dermatouch",
+      "url": "https://hiredoor.in/jobs/data-analyst-4ca23a"
+    },
+    {
+      "company": "F13 Technologies",
+      "role": "Cloud Intern (AWS)",
+      "to": "apply@f13.tech",
+      "subject": "Application: Cloud Intern (AWS) at F13 Technologies",
+      "url": "https://hiredoor.in/jobs/cloud-intern-aws--388eb8"
+    },
+    {
+      "company": "FNP",
+      "role": "SDE-1 Full Stack Engineer",
+      "to": "mansi.t@fnp.com",
+      "subject": "Application: SDE-1 Full Stack Engineer at FNP",
+      "url": "https://hiredoor.in/jobs/sde-1-full-stack-engineer-0f9609"
+    },
+    {
+      "company": "Mandelbulb Technologies",
+      "role": "Full Stack Developer",
+      "to": "gayatri.soni@mandelbulbtech.com",
+      "subject": "Application: Full Stack Developer at Mandelbulb Technologies",
+      "url": "https://hiredoor.in/jobs/full-stack-developer-94bc9e"
+    },
+    {
+      "company": "General Mills",
+      "role": "Data Analyst",
+      "to": "rachana.dakhave@genmills.com",
+      "subject": "Application: Data Analyst at General Mills",
+      "url": "https://hiredoor.in/jobs/data-analyst-d4753b"
+    },
+    {
+      "company": "THOUGHTS2BINARY",
+      "role": "QA Engineer",
+      "to": "palak.jain@thoughts2binary.com",
+      "subject": "Application: QA Engineer at THOUGHTS2BINARY",
+      "url": "https://hiredoor.in/jobs/qa-engineer-7e1b90"
     }
   ]
 }
