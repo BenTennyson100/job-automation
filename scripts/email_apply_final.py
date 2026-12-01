@@ -10,6 +10,7 @@ Output: state/email_apply_final.json
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -112,9 +113,14 @@ def main() -> int:
     emails = []
     for r in chosen:
         hint = (r.get("subject_hint") or "").strip()
+        subject = ""
         if hint:
             subject = hint.replace("[Your Name]", NAME).replace("[your name]", NAME)
-        else:
+            # drop a leftover "- Your Name" placeholder (unbracketed form)
+            subject = re.sub(r"[\s|–—-]*\byour name\b\s*$", "", subject, flags=re.I).strip()
+            if subject.lower() in {"", "your name"}:
+                subject = ""
+        if not subject:
             subject = f"Application for {r['title']} - {NAME}"
         where = f", {r['location']}" if r.get("location") else ""
         emails.append({
